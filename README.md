@@ -2,8 +2,6 @@
 
 Automatically fetches new posts from multiple RSS feeds and relays them as formatted embeds to a Discord App via webhook.
 
-Example use: [My Personal Testing Server](https://discord.gg/sB84pQft4y)
-
 ## Configuration
 
 Copy `config.example.json` to `config.json` and fill in your details:
